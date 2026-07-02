@@ -69,7 +69,7 @@ export default function Navbar() {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden md:block">
+          {/* <div className="hidden md:block">
             <motion.a
               href="#contact"
               whileHover={{ scale: 1.05, boxShadow: '0 0 20px rgba(168,85,247,0.4)' }}
@@ -78,7 +78,7 @@ export default function Navbar() {
             >
               Hire Me
             </motion.a>
-          </div>
+          </div> */}
 
           {/* Mobile Menu Toggle */}
           <button

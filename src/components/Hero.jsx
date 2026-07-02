@@ -24,16 +24,15 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-16">
         {/* Left — Text Content */}
         <div className="flex-1 text-center lg:text-left">
-          {/* Status Badge */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 px-4 py-2 glass rounded-full mb-6"
           >
-            {/* <span className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
-            <span className="text-sm text-slate-300 font-code">Available for work</span> */}
-          </motion.div>
+         <span className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
+            <span className="text-sm text-slate-300 font-code">Available for work</span> 
+          </motion.div>  */}
 
           {/* Greeting */}
           <motion.p
